@@ -1,0 +1,40 @@
+{
+  "name": "demo-changes--thermal-image-crack-detection",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react-dom": "^19.2.0",
+    "@google/genai": "^1.29.0",
+    "react": "^19.2.0",
+    "lucide-react": "^0.418.0",
+    "jspdf": "^2.5.1",
+    "html2canvas": "^1.4.1",
+    "recharts": "^2.12.7",
+    "vite": "^7.2.4",
+    "@vitejs/plugin-react": "^5.1.1",
+    "react-native": "^0.82.1",
+    "lucide-react-native": "^0.555.0",
+    "expo-location": "^19.0.7",
+    "expo-print": "^15.0.7",
+    "expo-sharing": "^14.0.7",
+    "expo-image-picker": "^17.0.8",
+    "expo-camera": "^17.0.9",
+    "@react-native-async-storage/async-storage": "^2.2.0",
+    "three": "^0.181.2",
+    "@react-three/fiber": "^9.4.2",
+    "@react-three/xr": "^6.6.28",
+    "path": "^0.12.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  }
+}

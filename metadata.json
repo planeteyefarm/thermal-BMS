@@ -1,0 +1,8 @@
+{
+  "name": "Demo Changes  Thermal Image Crack Detection",
+  "description": "An AI-powered application to transform photos into thermal images and detect structural issues like cracks and potholes with detailed analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "appId": "com.thermalai.app",
+  "appName": "AI Thermal Detection",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "Geolocation": {
+      "exact": true
+    }
+  }
+}
